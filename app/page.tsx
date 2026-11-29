@@ -52,10 +52,11 @@ export default function Home() {
     {/* Upfront Prices */}
     <h2 className="text-3xl font-bold text-center mt-16 mb-8 uppercase">Upfront Prices</h2>
     <div className="flex flex-col gap-6">
-    <div className="grid md:grid-cols-3 gap-6">
+    <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
     {[
       { name: "A/C Check", price: "$95", note: "Performance test and leak check" },
       { name: "Heat Check", price: "$95", note: "Performance test and coolant system check" },
+      { name: "A/C & Heat Check", price: "$150", note: "Both checks in one visit" },
       { name: "A/C Recharge", price: "from $225", note: "R-134a $225 · R-1234yf $365. Leak test, vacuum, dye and up to 2 lb of refrigerant" },
     ].map((item) => (
       <div key={item.name} className="p-6 border-2 border-slate-100 rounded-xl shadow-sm bg-white text-center">
