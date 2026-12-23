@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Tyler Heating & Air LLC | Mobile Automotive A/C and Heat",
-  description: `Mobile automotive A/C and heat service by appointment, weekday evenings and Saturdays. Serving ${COUNTY_COUNT} counties across Central Georgia including Houston, Bibb, Dooly, Peach, Crisp, Lee, and Sumter. Diagnosis, recharge, leak repair, and component replacement.`,
+  description: `Mobile automotive A/C and heat service by appointment, weekday evenings and Saturdays. Serving ${COUNTY_COUNT} counties across Central Georgia including Houston, Bibb, Dooly, Peach, Crisp, Lee, and Sumter. Diagnosis, recharge, leak repair, component replacement, and general auto repair.`,
 };
 
 export default function RootLayout({
@@ -37,7 +37,7 @@ export default function RootLayout({
     Tyler <span className="text-orange-600">Heating</span> & <span className="text-blue-600">Air</span> LLC
     </h1>
     <p className="text-xs font-bold text-slate-500 uppercase tracking-widest mt-1">
-    Mobile Automotive A/C and Heat
+    Mobile Automotive A/C, Heat &amp; General Auto Repair
     </p>
     </div>
 

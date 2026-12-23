@@ -34,8 +34,8 @@ export default function Home() {
     </section>
 
     {/* Services Section */}
-    <section className="py-16 px-6 max-w-6xl mx-auto">
-    <h2 className="text-3xl font-bold text-center mb-12 uppercase">Professional Services</h2>
+    <section className="pt-16 px-6 max-w-6xl mx-auto">
+    <h2 className="text-3xl font-bold text-center mb-8 uppercase">Professional Services</h2>
     <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
     {[
       "A/C Diagnosis & Leak Detection",
@@ -48,9 +48,11 @@ export default function Home() {
       </div>
     ))}
     </div>
+    </section>
 
     {/* Upfront Prices */}
-    <h2 className="text-3xl font-bold text-center mt-16 mb-8 uppercase">Upfront Prices</h2>
+    <section className="pt-16 px-6 max-w-6xl mx-auto">
+    <h2 className="text-3xl font-bold text-center mb-8 uppercase">Upfront Prices</h2>
     <div className="flex flex-col gap-6">
     <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
     {[
@@ -83,39 +85,137 @@ export default function Home() {
     </p>
     </div>
 
-    {/* Credit */}
+    {/* Deposit and check credit */}
     <div className="bg-orange-50 border-2 border-orange-500 rounded-xl p-6 text-center">
     <p className="font-bold text-lg">Your check or diagnosis comes off the repair</p>
     <p className="mt-2 text-slate-700">
-    Approve a repair the same visit and what you paid for the check, or up to 1 hour of diagnosis, is credited in full. The work can be done another day.
+    Approve a repair that visit and pay the deposit to schedule it, and what you paid for the check, or up to 1 hour of diagnosis, is credited in full. The work can be done another day.
+    </p>
+    <p className="font-bold text-lg mt-6">Deposit to schedule</p>
+    <p className="mt-2 text-slate-700">
+    This applies to all quoted repairs, A/C and heat included. Parts paid upfront, plus 25% of labor. If you supply the parts, the deposit is 25% of labor. The balance is due when the work is complete.
     </p>
     </div>
 
-    <div className="text-center">
-    <p className="font-semibold text-slate-800">
-    90-day warranty on labor. Parts carry the manufacturer&apos;s warranty.
-    </p>
-    <p className="mt-2 text-sm text-slate-500">
-    Travel is extra outside Zone 1 and isn&apos;t credited. See the service area below.
-    </p>
-    <p className="mt-2 text-sm text-slate-500">
-    Quoted repairs require a 50% deposit to schedule. The balance is due when the work is complete.
-    </p>
     </div>
+    </section>
+
+
+    {/* General Auto Repair */}
+    <section className="pt-16 px-6 max-w-6xl mx-auto">
+    <h2 className="text-3xl font-bold text-center mb-8 uppercase">General Auto Repair</h2>
+    <p className="text-center text-slate-600 max-w-3xl mx-auto mb-8">
+    A lot of common jobs have a flat price so you know the number up front. <strong className="text-slate-800">Prices below are labor only. Parts and fluids are extra.</strong> The flat rates are for most cars and trucks. Pair means left and right together.
+    </p>
+    <div className="grid md:grid-cols-2 gap-6">
+    {[
+      { title: "Brakes", items: [
+        ["Brake pads, front or rear pair", "$150"],
+        ["Brake pads and rotors, front or rear pair", "$225"],
+        ["Drum brake shoes and hardware, front or rear pair", "$225"],
+        ["Caliper or wheel cylinder, added during same job", "$75 each"],
+        ["Brake hose, added during same job", "$50 each"],
+        ["Brake fluid flush", "$95"],
+      ]},
+      { title: "Maintenance and Fluids", items: [
+        ["Oil change", "$75"],
+        ["Coolant flush", "$150"],
+        ["Differential fluid service, front or rear", "$95 each"],
+        ["Transfer case fluid service", "$75"],
+        ["Power steering fluid flush", "$95"],
+      ]},
+      { title: "Engine", items: [
+        ["Spark plugs, 4-cylinder", "$150"],
+        ["Spark plugs, V6", "$225"],
+        ["Spark plugs, V8", "$300"],
+        ["Ignition coil, added during same job", "$25 each"],
+        ["Serpentine belt", "$95"],
+        ["Serpentine belt and tensioner", "$150"],
+        ["Thermostat", "$150"],
+        ["Radiator", "$300"],
+        ["Fuel filter (external)", "$95"],
+        ["Valve cover gasket, one side / both sides", "$225 / $375"],
+        ["Engine mount", "$150 each"],
+      ]},
+      { title: "Suspension and Steering", items: [
+        ["Shocks, front or rear pair", "$150"],
+        ["Sway bar end links, pair", "$135"],
+        ["Sway bar frame bushings, added during same job", "$50"],
+        ["Outer tie rod ends, pair", "$180"],
+        ["Wheel hub and bearing assembly, one side / pair", "$225 / $375"],
+        ["Control arm, one side", "$225"],
+        ["CV axle, one side", "$225"],
+        ["U-joints, first / each additional during same job", "$150 / $75"],
+      ]},
+      { title: "Electrical, Starting, and Charging", items: [
+        ["Parasitic draw test (battery draining while parked)", "$150"],
+        ["Battery replacement", "$75"],
+        ["Alternator", "$225"],
+        ["Starter", "$225"],
+        ["Headlight or taillight bulb replacement", "$50"],
+        ["Window regulator", "$225"],
+        ["Door lock actuator", "$225"],
+        ["Blower motor", "$150"],
+        ["Blower resistor, added during same job", "$25"],
+      ]},
+    ].map((cat) => (
+      <div key={cat.title} className="p-6 border-2 border-slate-100 rounded-xl shadow-sm bg-white">
+      <h3 className="font-bold text-lg uppercase mb-4">{cat.title}</h3>
+      <ul>
+      {cat.items.map(([name, price]) => (
+        <li key={name} className="flex justify-between gap-4 py-2 border-b border-slate-100 last:border-0">
+        <span className="text-slate-700">{name}</span>
+        <span className="font-black text-orange-600 whitespace-nowrap">{price}</span>
+        </li>
+      ))}
+      </ul>
+      {cat.title === "Suspension and Steering" && (
+        <div className="bg-orange-50 border-2 border-orange-500 rounded-xl p-4 mt-4 text-sm text-slate-700">
+        <p className="font-bold text-slate-800">About alignments</p>
+        <p className="mt-2">I do not perform front-end alignments. Tie rod ends, control arms, ball joints, and struts require an alignment afterward, at a separate cost. Some other suspension work can affect alignment as well, and I will let you know if yours does.</p>
+        <p className="mt-2">Before I begin a repair that requires an alignment, I inspect the related steering and suspension components. If additional repairs are needed for the alignment to be performed, I will not start the job until those repairs are approved. This inspection is intended to make sure the vehicle is ready for the alignment shop, although the shop may still find an issue during its own inspection.</p>
+        <p className="mt-2">If the alignment shop finds an issue I did not catch, that decision is outside my control, and I cannot guarantee the shop will perform the alignment. Any additional repairs the shop requires are quoted separately and are not included in my price, and the alignment fee remains the customer's responsibility.</p>
+        <p className="mt-2">For drop-off repairs, I can arrange for the alignment to be completed at a shop that I trust.</p>
+        </div>
+      )}
+      </div>
+    ))}
+    </div>
+    <p className="text-center text-slate-600 max-w-3xl mx-auto mt-8">
+    Some jobs vary too much by vehicle for a flat price, like timing belts, water pumps, ball joints, struts, and transmission pan-drop service. Those are priced by the vehicle.
+    </p>
+    </section>
+
+    {/* How Pricing Works */}
+    <section className="pt-16 px-6 max-w-4xl mx-auto">
+    <h2 className="text-3xl font-bold text-center mb-8 uppercase">How Pricing Works</h2>
+    <div className="p-6 border-2 border-slate-100 rounded-xl shadow-sm bg-slate-50 text-slate-700">
+    <p>Before I inspect your vehicle, prices are estimates and can change if I find something extra or the job will take much longer than normal.</p>
+    <p className="mt-3">After inspection, I can quote it. That price is solid unless something unexpected comes up, like a stuck or broken bolt.</p>
+    <p className="mt-3">If that happens, I&apos;ll stop and ask first. You can take the vehicle as it sits, or approve the extra cost on top of the quote.</p>
+    </div>
+    </section>
+
+    {/* Warranty */}
+    <section className="pt-16 pb-16 px-6 max-w-4xl mx-auto">
+    <h2 className="text-3xl font-bold text-center mb-8 uppercase">Warranty</h2>
+    <div className="bg-orange-50 border-2 border-orange-500 rounded-xl p-6 text-center">
+    <p className="font-bold text-lg">90-day warranty on labor</p>
+    <p className="mt-2 text-slate-700">Parts carry the manufacturer&apos;s warranty. If someone else alters or repairs my work afterward, the labor warranty is void. Customer-supplied parts carry no warranty from me, and labor to replace a defective customer-supplied part is not covered. An A/C recharge without a leak repair is not covered for refrigerant loss.</p>
     </div>
     </section>
 
     {/* Service Area Section */}
     <section className="bg-slate-50 border-t border-slate-100 py-16 px-6">
     <div className="max-w-4xl mx-auto text-center">
-    <h2 className="text-3xl font-bold mb-4 uppercase">Service Area</h2>
+    <h2 className="text-3xl font-bold mb-8 uppercase">Service Area</h2>
     <p className="text-lg text-slate-600 mb-8">
     Mobile service across Central Georgia, based in Unadilla. Travel is priced by county, with one travel fee per visit.
     </p>
     <ZoneMap />
     <div className="grid gap-6 md:grid-cols-3 text-left">
     {ZONES.map((zone) => (
-      <div key={zone.name} className="bg-white border border-slate-200 rounded-xl p-5">
+      <div key={zone.name} className="bg-white border border-slate-200 rounded-xl p-6">
       <h3 className="font-bold text-slate-800 uppercase flex items-center gap-2">
       <span className="inline-block w-3 h-3 rounded-sm border border-slate-300" style={{ backgroundColor: zone.fill }} />
       {zone.name}
@@ -133,7 +233,7 @@ export default function Home() {
     </div>
     <p className="text-sm text-slate-500 mt-8 max-w-2xl mx-auto">
     Outside these counties? Call or text for a quote.
-    Your travel fee is based on the county where the vehicle is located and is charged once per visit. Travel fees are not credited toward repairs.
+    Your travel fee is based on the county where the vehicle is located. Travel fees are not credited toward repairs.
     </p>
     </div>
     </section>
