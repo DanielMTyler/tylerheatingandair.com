@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Tyler Heating & Air LLC | Mobile Automotive A/C and Heat",
+  title: "Tyler Heating & Air LLC | Mobile Automotive A/C, Heat & General Auto Repair",
   description: `Mobile automotive A/C and heat service by appointment, weekday evenings and Saturdays. Serving ${COUNTY_COUNT} counties across Central Georgia including Houston, Bibb, Dooly, Peach, Crisp, Lee, and Sumter. Diagnosis, recharge, leak repair, component replacement, and general auto repair.`,
 };
 
@@ -66,7 +66,7 @@ export default function RootLayout({
     <div className="max-w-7xl mx-auto grid md:grid-cols-3 gap-8 text-center md:text-left">
     <div>
     <h2 className="text-white font-bold mb-4 uppercase">Tyler Heating & Air LLC</h2>
-    <p className="text-sm">Mobile Automotive A/C and Heat</p>
+    <p className="text-sm">Mobile Automotive A/C, Heat &amp; General Auto Repair</p>
     <p className="text-sm">By appointment, weekday evenings and Saturdays. Text anytime to book.</p>
     <p className="text-sm">Mon to Fri: 4 PM to 8 PM</p>
     <p className="text-sm">Sat: 8 AM to 5 PM &middot; Sun: Closed</p>

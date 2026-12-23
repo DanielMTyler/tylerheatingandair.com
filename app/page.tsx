@@ -8,7 +8,7 @@ export default function Home() {
     <section className="relative bg-slate-900 text-white py-16 px-6 text-center">
     <div className="max-w-4xl mx-auto">
     <h1 className="text-4xl md:text-6xl font-black mb-4 uppercase tracking-tight">
-    Mobile Automotive <span className="text-orange-500">A/C</span> and <span className="text-blue-400">Heat</span>
+    Mobile Automotive <span className="text-orange-500">A/C</span>, <span className="text-blue-400">Heat</span> &amp; General Auto Repair
     </h1>
     <p className="text-xl md:text-2xl font-semibold mb-3">
     By Appointment Only &middot; Serving Central Georgia
