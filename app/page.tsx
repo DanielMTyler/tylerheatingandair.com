@@ -33,6 +33,14 @@ export default function Home() {
     </div>
     </section>
 
+    {/* Why Tyler Heating & Air */}
+    <section className="pt-16 px-6 max-w-4xl mx-auto text-center">
+    <h2 className="text-3xl font-bold mb-6 uppercase">Done Right</h2>
+    <p className="text-lg text-slate-700">
+    My background is avionics, where &apos;close enough&apos; isn&apos;t good enough. I&apos;m not the fastest or the cheapest, but I take the time to diagnose it right and fix it right. That means checking the system properly, explaining what I found, and not throwing parts at a problem hoping one sticks.
+    </p>
+    </section>
+
     {/* Services Section */}
     <section className="pt-16 px-6 max-w-6xl mx-auto">
     <h2 className="text-3xl font-bold text-center mb-8 uppercase">Professional Services</h2>
